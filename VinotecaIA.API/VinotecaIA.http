@@ -1,0 +1,6 @@
+@VinotecaIA_HostAddress = http://localhost:5164
+
+GET {{VinotecaIA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
